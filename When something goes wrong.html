@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When something goes wrong</title>
+<style>
+@page { size: A4 portrait; margin: 14mm 13mm 16mm; @bottom-left { content: "When something goes wrong"; font: 9pt Arial, sans-serif; } @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 9pt Arial, sans-serif; } }
+* { box-sizing: border-box; }
+body { margin: 0 auto; padding: 24px 20px 60px; max-width: 184mm; background: #fff; color: #000; font: 11.5pt/1.45 Arial, "Noto Sans", sans-serif; }
+h1 { font-size: 20pt; line-height: 1.2; margin: 0 0 6pt; }
+h2 { font-size: 15pt; line-height: 1.25; margin: 20pt 0 5pt; padding-top: 5pt; border-top: 2px solid #000; break-after: avoid; }
+p { margin: 0 0 7pt; } ul, ol { margin: 0 0 8pt; padding-left: 20pt; } li { margin-bottom: 4pt; break-inside: avoid; }
+a { color: #000; }
+section { break-inside: avoid; }
+table { width: 100%; border-collapse: collapse; margin: 4pt 0 10pt; table-layout: fixed; }
+th, td { border: 1px solid #000; padding: 4pt 5pt; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+th { border-bottom-width: 2px; } tr { break-inside: avoid; } .blank td { height: 25pt; }
+.stop { border: 2px solid #000; padding: 6pt 9pt; margin: 6pt 0 10pt; break-inside: avoid; } .stop > :last-child { margin-bottom: 0; }
+.f { display: flex; flex-wrap: wrap; gap: 8pt 16pt; margin: 6pt 0 11pt; break-inside: avoid; } .f span { flex: 1 1 40%; display: flex; align-items: flex-end; gap: 5pt; } .f span::after { content: ""; flex: 1; min-width: 60pt; border-bottom: 1px solid #000; height: 17pt; } .f .w { flex-basis: 100%; }
+code { font: 10pt/1.4 Consolas, "Courier New", monospace; overflow-wrap: anywhere; }
+@media print { body { padding: 0; max-width: none; } }
+</style>
+</head>
+<body>
+<h1>When something goes wrong</h1>
+<p>Keep this guide on paper near the till. Find what you see, and follow the steps in order.</p>
+<div class="f"><span>Support name</span><span>Support phone</span><span>Hours</span><span>Second contact</span><span>Owner’s phone</span><span>Accountant’s phone</span><span class="w">Where the hand-written bill book is kept</span><span class="w">Where the backup drive is kept</span></div>
+
+<div class="stop"><p><b>Always</b></p>
+<ul>
+<li>Guests come first. If the till is not working after 5 minutes, write bills by hand and call support.</li>
+<li>Never delete, move or copy files in the till’s folder. Never restore a backup yourself.</li>
+<li>Never tell anyone a PIN or the recovery code, on the phone or in a message. Support does not need them.</li>
+</ul></div>
+
+<table><colgroup><col style="width:60%"><col style="width:40%"></colgroup><thead><tr><th scope="col">What you see</th><th scope="col">Go to</th></tr></thead><tbody>
+<tr><td>The till does not open, or says it can’t reach the till program</td><td><a href="#open">1. Till won’t open</a></td></tr>
+<tr><td>The kitchen did not get a ticket</td><td><a href="#kot">2. KOT not printing</a></td></tr>
+<tr><td>The same ticket came out twice</td><td><a href="#twice">3. Duplicate ticket</a></td></tr>
+<tr><td>The till asks you to check the date</td><td><a href="#date">4. Wrong date</a></td></tr>
+<tr><td>The computer does not start</td><td><a href="#dead">5. Computer died</a></td></tr>
+<tr><td>A PIN does not work</td><td><a href="#pin">6. Forgot PIN</a></td></tr>
+<tr><td>Money in the drawer is more or less than expected</td><td><a href="#cash">7. Cash doesn’t match</a></td></tr>
+<tr><td>A tablet or kitchen screen says “Not connected”, or is lost</td><td><a href="#devices">8. Tablets and screens</a></td></tr>
+<tr><td>The top of the screen says that something needs attention</td><td><a href="#health">9. Needs attention</a></td></tr>
+</tbody></table>
+
+<section id="open"><h2>1. Till won’t open</h2>
+<ol>
+<li>Double-click <b>Billori</b> on the desktop. If its window was only closed or hidden, it comes back at once. The message “This till is already open on this computer” means the same.</li>
+<li>If the screen says “Can’t reach the till program”, leave it open and wait one minute. It tries again by itself. Do not enter the order a second time.</li>
+<li>If it is still not working, restart the computer once from the Windows Start menu. Open <b>Billori</b> from the desktop or the Start menu.</li>
+<li>Open <b>Bills</b> and <b>Tables</b>. Check that the last bill and the open orders are there before you go on.</li>
+</ol>
+<div class="stop"><p><b>Stop and call</b> if it does not open after one restart, if the menu or old bills are missing, or if a message says the data is damaged or was made by a different version. Do not start again with an empty till.</p></div></section>
+
+<section id="kot"><h2>2. KOT not printing</h2>
+<ol>
+<li>Tell the kitchen the order by voice or on paper now.</li>
+<li>Check the printer: power on, paper in, lid closed, no red light, cable in place.</li>
+<li>Open <b>Printing</b>. Read the message on the ticket.
+<ul>
+<li>“Not printed. It is tried again by itself.” Once the printer is ready, wait half a minute.</li>
+<li>“Check the paper first. This may have printed already.” Look at the paper in the kitchen. If the whole ticket is there, choose <b>It did print</b>. If it is not, choose <b>Print again</b>.</li>
+</ul></li>
+<li>If that printer is broken, pick another printer in the list on the ticket and choose <b>Send to this printer</b>. Tell the kitchen where the paper will come out.</li>
+<li>If a ticket is not in <b>Printing</b>, open <b>Kitchen</b>. All tickets that are not ready are listed there.</li>
+</ol>
+<div class="stop"><p><b>Stop and call</b> if no printer works after these steps. You can go on billing. Read the tickets to the kitchen from the <b>Kitchen</b> screen.</p></div></section>
+
+<section id="twice"><h2>3. Duplicate ticket</h2>
+<ol>
+<li>Ask the kitchen to hold the second ticket.</li>
+<li>Compare the KOT numbers. <b>Same number:</b> it is a copy. Cook it once and throw the copy away. Copies made by the till are marked as duplicates.</li>
+<li><b>Different numbers:</b> these are two orders. Open the table and look at the quantity. If the item was entered twice by mistake, cancel the extra one on the order. The kitchen then gets a cancellation ticket.</li>
+</ol>
+<div class="stop"><p><b>Stop and call</b> if copies without a duplicate mark come out again and again. Keep the papers for support.</p></div></section>
+
+<section id="date"><h2>4. Wrong date</h2>
+<p>The till shows “Check the date on this computer” when the date does not fit the last bill. Nothing was saved yet.</p>
+<ol>
+<li>Compare the date and time on the screen with a phone. Check the year too.</li>
+<li><b>If it is wrong:</b> choose <b>Go back</b>. Set the date, time and India time zone in Windows. Then try the bill again.</li>
+<li><b>If it is right,</b> for example after some closed days: write the reason and choose <b>The date is right, continue</b>. For a cashier, a manager or the owner must approve.</li>
+<li>If the date is wrong again after every restart, the small battery inside the computer may be empty. Have it replaced.</li>
+</ol>
+<div class="stop"><p><b>Stop and call</b> if bills were already made with a wrong date. Do not cancel them. Write down the first and last bill number, and tell your accountant.</p></div></section>
+
+<section id="dead"><h2>5. Computer died</h2>
+<ol>
+<li>Check the wall switch, plug, UPS and screen cable. Hold the power button for 10 seconds, let go, then press it once.</li>
+<li>If it does not start, write bills by hand from the bill book. Note the time, table, items, amount and how the guest paid. Keep every paper.</li>
+<li>Unplug the backup drive and keep it safe. Do not plug it into other computers.</li>
+<li>Call support. Have the backup drive ready. The owner should know where the recovery code is.</li>
+</ol>
+<div class="stop"><p><b>Do not</b> restore a backup yourself, and do not start billing on another computer. The backup may lack the last bills, and two computers can give the same bill number. If the old computer starts again later, do not bill on it before support says so.</p></div></section>
+
+<section id="pin"><h2>6. Forgot PIN</h2>
+<ol>
+<li>Stop guessing. After five wrong tries, that person’s PIN is locked for five minutes. Then it can be tried again.</li>
+<li>Do not borrow another person’s PIN. The records would show the wrong name.</li>
+<li>Only the owner can set a new PIN for a person. Until then, a manager or the owner can sign in and do that work.</li>
+</ol>
+<div class="stop"><p><b>If the owner has forgotten their own PIN,</b> choose <b>Forgot the owner PIN?</b> on the sign-in screen and enter the recovery code written down when backups were set up. <b>Stop and call</b> if there is no recovery code. Never read the code out to anyone, not even support.</p></div></section>
+
+<section id="cash"><h2>7. Cash doesn’t match</h2>
+<ol>
+<li>Count again with a second person. Count the notes and coins into groups.</li>
+<li>Work out what should be there: cash at the start, plus cash taken for bills, plus cash put in, less cash taken out, less cash given back to guests. Change given to a guest is not counted as a sale.</li>
+<li>Open <b>Bills</b>. Look for a bill marked cash that was paid by UPI or card, or the other way round. Look for bills still marked “To pay”.</li>
+<li>Look for cash that went out without a note, such as for vegetables, gas or a tip.</li>
+<li>Write down the real amount and the difference. Both people sign.</li>
+</ol>
+<div class="stop"><p><b>Do not</b> cancel a bill or make a false one to make the cash match. <b>Stop and call</b> support if a bill shows a wrong total, or if a payment you took is missing.</p></div>
+<div class="f"><span>Date</span><span>Should be</span><span>Counted</span><span>Difference</span><span>Signed</span><span>Signed</span></div></section>
+
+<section id="devices"><h2>8. Tablets and screens</h2>
+<ol>
+<li><b>“Not connected”:</b> check that the main till is on, and that the tablet uses the staff Wi-Fi. What was typed is kept. If it lasts more than a few minutes, take orders on paper and enter them on the main till.</li>
+<li>When it is back, look at the order on the main till before you send it again.</li>
+<li><b>The device asks to be connected again:</b> the owner adds it in <b>Settings</b>, <b>Other devices</b>, <b>Add a device</b>. This is normal after going live and after a backup is restored.</li>
+<li><b>Lost or stolen:</b> call the owner at once. In <b>Settings</b>, <b>Other devices</b>, the owner chooses <b>Remove</b> beside its name. If it was stolen, also change the staff Wi-Fi password. If someone may have seen a PIN, set a new one under <b>Staff</b>.</li>
+</ol>
+<div class="stop"><p><b>Never</b> turn off the Windows firewall, and never type a PIN on a page with the warning “Your connection is not private”. The main till goes on billing without the other devices.</p></div></section>
+
+<section id="health"><h2>9. Needs attention</h2>
+<ol>
+<li>Tap the words at the top of the screen. They say what is wrong and what to do.</li>
+<li><b>Backup:</b> check that the backup drive is plugged in. The till tries again by itself.</li>
+<li><b>Online copy stopped:</b> billing goes on. Tell the owner, who can open <b>Settings</b>, <b>Cloud</b>.</li>
+<li><b>An update or the subscription:</b> billing goes on. Tell the owner. Never start an update while guests are here.</li>
+<li>The owner sees every check under <b>Settings</b>, <b>Till health</b>.</li>
+</ol>
+<div class="stop"><p><b>Stop and call</b> if it says “act now” and its steps do not help, or if it names the billing data or the bill numbers.</p></div></section>
+
+<section><h2>Before you call</h2>
+<p>Write down what you saw. Take a photo of the message, without guests’ names or phone numbers.</p>
+<table class="blank"><colgroup><col style="width:18%"><col style="width:42%"><col style="width:40%"></colgroup><thead><tr><th scope="col">Date and time</th><th scope="col">What happened, exact message</th><th scope="col">What you did, last bill number</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table>
+<p><b>Support file.</b> Support may ask for one. The owner opens <b>Settings</b>, <b>Till health</b>, and chooses <b>Show the support file</b>. Read all of it, then choose <b>I have read it. Save the file</b>. If the till does not open, support can help you make one another way.</p>
+<p>The file has no guest details, staff names, PINs, item names, prices or sales amounts. It shows how many bills there are. It is never sent by itself. You decide whether to give it to support.</p></section>
+</body>
+</html>
