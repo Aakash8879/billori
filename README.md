@@ -2,9 +2,9 @@
 
 Restaurant billing for India, on your own Windows computer. Billing works without internet.
 
-## [Download Billori for Windows](https://github.com/Aakash8879/billori/releases/latest/download/Billori-Setup.exe)
+## [Download Billori for Windows](https://github.com/Aakash8879/billori/raw/download/Billori-Setup.exe)
 
-Windows 10 or 11, 500 MB of free space. No administrator password is needed. Choose **Try it with a sample restaurant** to look around first.
+Version 0.9.12, 34 MB. Windows 10 or 11, 500 MB of free space. No administrator password is needed. Choose **Try it with a sample restaurant** to look around first.
 
 ![The Dashboard, with a made-up restaurant](dashboard.png)
 
